@@ -1,0 +1,27 @@
+{
+	"name": "light-in-motion",
+	"version": "1.0.0",
+	"description": "An articulated figure in light, moving through a two-dimensional coordinate grid.",
+	"license": "MIT",
+	"private": true,
+	"dependencies": {
+		"@remotion/cli": "4.0.547",
+		"@remotion/zod-types": "4.0.547",
+		"react": "19.3.1",
+		"react-dom": "19.3.1",
+		"remotion": "4.0.547",
+		"zod": "4.6.7"
+	},
+	"devDependencies": {
+		"@types/react": "19.3.0",
+		"typescript": "5.9.3"
+	},
+	"scripts": {
+		"dev": "remotion studio",
+		"build": "remotion bundle",
+		"typecheck": "tsc --noEmit"
+	},
+	"allowScripts": {
+		"esbuild": false
+	}
+}

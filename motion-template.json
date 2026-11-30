@@ -1,0 +1,23 @@
+{
+  "manifestVersion": 1,
+  "name": "motion-light-person-d2c44a8c",
+  "license": "MIT",
+  "repository": {
+    "owner": "lhphong1409",
+    "name": "light-in-motion-e2e-20261130"
+  },
+  "templates": [
+    {
+      "slug": "light-in-motion",
+      "compositionId": "LightInMotion",
+      "entryPoint": "src/index.ts",
+      "title": "Light in Motion",
+      "description": "An eight-second motion study of a luminous figure traversing a 2D grid, with ghost poses and a visible trajectory. Customize the title, accent, travel range, and motion trails.",
+      "tags": [
+        "motion-study",
+        "character",
+        "grid"
+      ]
+    }
+  ]
+}
